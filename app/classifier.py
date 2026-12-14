@@ -10,4 +10,7 @@ def classify(text: str) -> dict:
     if "login" in text or "password" in text:
         return {"category": "auth", "priority": "medium"}
 
+    if "wifi" in text or "router" in text:
+        return {"category": "network", "priority": "medium"}
+
     return {"category": "unknown", "priority": "review"}
